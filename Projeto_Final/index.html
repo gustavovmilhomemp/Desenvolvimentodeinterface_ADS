@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vingadores: Doutor Destino | Guia de Maratona</title>
+  <link rel="stylesheet" href="estilo.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <a class="logo" href="#inicio">MARVEL • GUIA MCU</a>
+    <nav>
+      <a href="#sobre">O que sabemos</a>
+      <a href="#maratona">Maratona</a>
+      <a href="#final">Considerações</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="inicio">
+      <h1>O destino <span>está chegando.</span></h1>
+      <p>Prepare-se para <em>Vingadores: Doutor Destino</em>. Relembre acontecimentos,
+         personagens e conexões importantes antes do próximo capítulo do Universo Marvel.</p>
+      <a class="botao" href="#maratona">Explorar a maratona</a>
+
+      <div class="cards">
+        <article class="card">
+          <h3>Guia de preparação</h3>
+          <p>Filmes e séries para rever antes da estreia.</p>
+        </article>
+        <article class="card">
+          <h3>Universo Marvel</h3>
+          <p>Histórias que se conectam no cinema e no streaming.</p>
+        </article>
+        <article class="card">
+          <h3>Estreia no Brasil</h3>
+          <p>17 de dezembro de 2026, nos cinemas.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="sobre">
+      <h2>O que sabemos até agora</h2>
+      <div class="cards cards-2">
+        <article class="card">
+          <span class="selo">Anunciado</span>
+          <h3>Um novo encontro</h3>
+          <ul>
+            <li>Robert Downey Jr. interpreta Victor Von Doom, o Doutor Destino.</li>
+            <li>Os irmãos Russo voltam a dirigir os Vingadores.</li>
+            <li>O elenco reúne heróis de diferentes equipes.</li>
+          </ul>
+        </article>
+        <article class="card">
+          <span class="selo selo-teoria">Expectativa, não confirmação</span>
+          <h3>O que ainda é teoria</h3>
+          <p>Como os personagens vão se encontrar e qual é o plano do vilão ainda são
+             perguntas em aberto. Detalhes de enredo podem mudar.</p>
+        </article>
+      </div>
+    </section>
+
+  
+    <section id="maratona">
+      <h2>Uma maratona antes do destino</h2>
+      <p>Use os filtros abaixo para organizar a sua lista.</p>
+
+      <div class="filtros">
+        <button class="filter-button active" data-filter="todos">Todos</button>
+        <button class="filter-button" data-filter="avengers">História dos Vingadores</button>
+        <button class="filter-button" data-filter="multiverso">Quarteto e multiverso</button>
+      </div>
+      <p>Títulos na seleção: <strong id="contador">5</strong></p>
+
+      <div class="grade">
+        <article class="movie-card" data-categoria="avengers">
+          <img src="img/guerra-infinita.png" alt="Pôster de Vingadores: Guerra Infinita">
+          <h3>Vingadores: Guerra Infinita (2018)</h3>
+          <p>Um conflito decisivo que reúne heróis diante de uma ameaça de escala cósmica.</p>
+        </article>
+        <article class="movie-card" data-categoria="avengers">
+          <img src="img/ultimato.jpg" alt="Pôster de Vingadores: Ultimato">
+          <h3>Vingadores: Ultimato (2019)</h3>
+          <p>As consequências da batalha anterior e o encerramento de um ciclo do MCU.</p>
+        </article>
+        <article class="movie-card" data-categoria="multiverso">
+          <img src="img/doutor-estranho.png" alt="Arte de Doutor Estranho no Multiverso da Loucura">
+          <h3>Doutor Estranho no Multiverso da Loucura (2022)</h3>
+          <p>Explora variantes, realidades alternativas e os riscos do multiverso.</p>
+        </article>
+        <article class="movie-card" data-categoria="multiverso">
+          <img src="img/loki.jpg" alt="Arte da série Loki">
+          <h3>Loki (série, 2021–2023)</h3>
+          <p>Apresenta linhas temporais, variantes e a organização do tempo.</p>
+        </article>
+        <article class="movie-card" data-categoria="multiverso">
+          <img src="img/quarteto-fantastico.png" alt="Arte de Quarteto Fantástico: Primeiros Passos">
+          <h3>Quarteto Fantástico: Primeiros Passos (2025)</h3>
+          <p>Apresenta uma equipe central para o universo Marvel e suas histórias cósmicas.</p>
+        </article>
+      </div>
+    </section>
+
+  
+    <section id="final">
+      <h2>O começo do fim de um capítulo que marcou gerações</h2>
+      <div class="final-grade">
+        <article class="card">
+          <h3>O que esperamos</h3>
+          <p>Mais do que reunir personagens, um novo filme dos Vingadores carrega o peso de
+             continuar uma saga construída ao longo de anos.</p>
+          <ul>
+            <li>Encontros entre diferentes equipes e personagens.</li>
+            <li>Novos desafios ligados ao multiverso.</li>
+            <li>Consequências para as próximas histórias da Marvel.</li>
+          </ul>
+        </article>
+
+        <img class="poster-final" src="img/poster.jpg" alt="Pôster de Vingadores: Doutor Destino, com o vilão encapuzado diante de um vitral verde">
+
+        <article class="card">
+          <h3>Trailer oficial</h3>
+          <iframe src="https://www.youtube.com/embed/TcBtFtkQFiU"
+                  title="Trailer oficial dublado de Vingadores: Doutor Destino"
+                  allowfullscreen loading="lazy"></iframe>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Projeto Final de Desenvolvimento de Interfaces. Prof. Kadidja.</p>
+    <p>© 2026 · Desenvolvido por Gustavo Vinícius</p>
+  </footer>
+
+</body>
+</html>
