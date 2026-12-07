@@ -23,13 +23,23 @@ A página tem quatro camadas, que se navegam por âncoras no menu:
 
 ## 3. Protótipo
 
-[2 ou 3 frases sobre o que você fez no caderno, o que fez no Canva e o que mudou até o site]
-
-![Rascunho feito no caderno](Protótipo/01-rascunho-caderno.jpg)
+![Rascunho feito no caderno](Protótipo/01-rascunho-caderno.jpeg)
 *Rascunho feito no caderno.*
 
-![Versões feitas no Canva](Protótipo/02-canva-secao-final.png)
-*Versão no Canva da seção final.
+![Minha versão no Canva, tela 1](Protótipo/canva-minhaversao-protótipo-tela1.png)
+*Minha versão no Canva, tela 1.*
+
+![Versão com apoio de IA, tela 1](Protótipo/canva-versão-IA-protótipo-tela1.png)
+*Versão com apoio de IA, tela 1.*
+
+![Versão com apoio de IA, tela 2](Protótipo/canva-versão-IA-protótipo-tela2.png)
+*Versão com apoio de IA, tela 2.*
+
+![Versão com apoio de IA, tela 3](Protótipo/canva-versão-IA-protótipo-tela3.png)
+*Versão com apoio de IA, tela 3.*
+
+![Versão com apoio de IA, tela 4](Protótipo/canva-versão-IA-protótipo-tela4.png)
+*Versão com apoio de IA, tela 4.*
 
 ## 4. Decisões de design e usabilidade
 
