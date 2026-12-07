@@ -23,6 +23,14 @@ A página tem quatro camadas, que se navegam por âncoras no menu:
 
 ## 3. Protótipo
 
+[2 ou 3 frases sobre o que você fez no caderno, o que fez no Canva e o que mudou até o site]
+
+![Rascunho feito no caderno](Protótipo/01-rascunho-caderno.jpg)
+*Rascunho feito no caderno.*
+
+![Versões feitas no Canva](Protótipo/02-canva-secao-final.png)
+*Versão no Canva da seção final.
+
 ## 4. Decisões de design e usabilidade
 
 - **Tema escuro com tons de verde:** Baseado no clima do filme e dá bom contraste para o texto claro e para os pôsteres.
