@@ -92,10 +92,10 @@ O arquivo `script.js` faz o filtro da maratona:
 
 Conforme a orientação da disciplina, declaro que usei IA como apoio neste projeto:
 
-- **Protótipo:** o rascunho do caderno foi interamente feito por mim, e as ultimas duas imagens do Canva foram geradas com ajuda da IA do Canva.
+- **Protótipo:** o rascunho do caderno foi interamente feito por mim, e as ultimas 4 imagens do Canva foram geradas com ajuda da IA do Canva.
 - **Código:** A IA ajudou a organizar a estrutura que ficou quebrada, e a tirar dúvidas de modelo CSS que não funcionavam.
-- **Textos:** Grande base dos textos foram feitos inspirados em sites de noticias do assunto abordado no projeto
-- **O que eu decidi e fiz:** [Eu decidi fazer o tema, a ordem das seções e os filmes escolhidos pra reforçar o assunto]
+- **Textos:** Grande base dos textos foram feitos inspirados em sites de noticias do assunto abordado no projeto.
+- **O que eu decidi e fiz:** Eu decidi fazer o tema, a ordem das seções e os filmes escolhidos pra reforçar o assunto.
 
 ## 9. Organização dos arquivos
 
